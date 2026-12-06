@@ -1,0 +1,28 @@
+regra;palavras_chave;sentido;natureza;grupo;subcategoria;confianca;observacao;valor_abs_max
+R01;DISPONIVEL PIX;E;Clínica;Receita;Vendas via Pix;Alta;Crédito de vendas identificado no extrato;
+R02;DISPONIVEL CREDITO;E;Clínica;Receita;Vendas cartão de crédito;Alta;Crédito de vendas identificado no extrato;
+R03;DISPONIVEL DEBITO;E;Clínica;Receita;Vendas cartão de débito;Alta;Crédito de vendas identificado no extrato;
+R04;STONE PRINCIPAL;E;Clínica;Receita;Recebíveis da maquininha;Alta;Repasse de vendas (confirmado com o cliente);
+R05;tipo:Transação@Stone;E;Clínica;Receita;Pagamento de paciente;Alta;Crédito de cliente direto na conta;
+R06;FACEBOOK;S;Clínica;Marketing;Tráfego pago (Meta Ads);Alta;;
+R07;NOME DA SOCIAL MEDIA;S;Clínica;Marketing;Social media;Alta;Exemplo: substitua pelo nome do prestador;
+R08;IOF;S;Clínica;Marketing;Ferramentas de conteúdo (IA);Média;IOF de compra internacional;
+R09;FORNECEDOR DE MATERIAL A|FORNECEDOR DE MATERIAL B;S;Clínica;Insumos;Material médico/odontológico;Alta;Exemplo: substitua pelos fornecedores;
+R10;LOCADOR DA SALA;S;Clínica;Ocupação;Aluguel;Alta;Exemplo: substitua pelo nome do locador;
+R11;COWORKING;S;Clínica;Ocupação;Aluguel coworking;Alta;;
+R12;PACIENTE DEVOLVIDO;S;Clínica;Deduções da receita;Devolução a paciente;Média;Exemplo: estorno de procedimento;
+R13;CDB;S;Não operacional;Investimentos;Aplicação em CDB;Alta;Dinheiro guardado, não é despesa;
+R14;CDB;E;Não operacional;Investimentos;Resgate de CDB;Alta;Dinheiro que voltou da aplicação, não é receita;
+R15;NOME DA SOCIA;S;Não operacional;Retiradas da sócia;Pix para a própria sócia;Alta;Exemplo: substitua pelo nome da sócia;
+R16;NOME DO SOCIO;*;Não operacional;Transferências familiares;Aporte / retirada do sócio;Alta;Exemplo: substitua pelo nome do sócio;
+R17;SOBRENOME DA FAMILIA;S;Pessoal;Família;Pix para familiar;Média;Exemplo: substitua pelo sobrenome;
+R18;UBER;*;Pessoal;Transporte;Uber;Média;;
+R19;AUTO POSTO|DERIVADOS DE PETROLEO;S;Pessoal;Transporte;Combustível;Alta;;
+R20;ESTACIONAMENTO;S;Pessoal;Transporte;Estacionamento;Alta;;
+R21;DROGASIL|DROGARIA|RAIA;S;Pessoal;Saúde;Farmácia;Média;;
+R22;SUPERMERCADO|ATACADAO|SACOLAO;S;Pessoal;Mercado;Mercado / varejo;Média;;
+R23;RESTAURANTE|PANIFICADORA|LANCHES|SUSHI;S;Pessoal;Alimentação;Restaurante / lanche;Média;;
+R24;INGRESSO COM|CINEMA;S;Pessoal;Lazer;Cinema / eventos;Alta;;
+R25;AZUL LINHAS|GOL LINHAS|LATAM;S;Pessoal;Viagem;Passagens aéreas;Média;;
+R26;ENERGIA|INTERNET;S;Pessoal;Casa;Contas da casa;Média;Confirmar se é da clínica ou de casa;
+R99;(sem regra);*;A confirmar;A confirmar;Sem identificação;Baixa;Perguntar a finalidade;

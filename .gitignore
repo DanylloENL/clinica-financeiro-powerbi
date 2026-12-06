@@ -14,3 +14,6 @@ __pycache__/
 # Regras reais de classificação (têm nomes de pessoas)
 scripts/regras.csv
 regras_privadas.csv
+
+# Exceção: regras de exemplo (genéricas, sem dados do cliente)
+!scripts/regras_exemplo.csv
