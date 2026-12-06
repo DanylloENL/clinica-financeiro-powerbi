@@ -1,0 +1,124 @@
+{
+  "name": "Clínica · Tema escuro",
+  "dataColors": [
+    "#4C8DFF",
+    "#3CC48A",
+    "#F06B6B",
+    "#F5B94A",
+    "#9AA6B8",
+    "#B48CF2",
+    "#4FD1D9",
+    "#6B778A"
+  ],
+  "good": "#3CC48A",
+  "neutral": "#F5B94A",
+  "bad": "#F06B6B",
+  "background": "#1E2633",
+  "backgroundLight": "#283244",
+  "backgroundNeutral": "#3A4558",
+  "foreground": "#F2F4F8",
+  "foregroundNeutralSecondary": "#A7B1C2",
+  "foregroundNeutralTertiary": "#7D889A",
+  "tableAccent": "#4C8DFF",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#F2F4F8"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#F2F4F8"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#A7B1C2"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#F2F4F8"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1E2633"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#2E3A4D"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#1E2633"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#161C26"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "waterfallChart": {
+      "*": {
+        "sentimentColors": [
+          {
+            "increaseFill": {
+              "solid": {
+                "color": "#3CC48A"
+              }
+            },
+            "decreaseFill": {
+              "solid": {
+                "color": "#F06B6B"
+              }
+            },
+            "totalFill": {
+              "solid": {
+                "color": "#4C8DFF"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Dados do cliente: nunca versionar
+01_dados_brutos/
+02_dados_tratados/
+*.csv
+*.xlsx
+*.pbix
+*.pdf
+
+# Temporários
+~$*
+__pycache__/
+.ipynb_checkpoints/
+
+# Regras reais de classificação (têm nomes de pessoas)
+scripts/regras.csv
+regras_privadas.csv
